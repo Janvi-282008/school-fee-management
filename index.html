@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>School Fee Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>School Fee Management System</h1>
+        <p>Student Fee Administration</p>
+    </header>
+
+    <main class="container">
+
+        <section class="dashboard">
+            <div class="card">
+                <h3>Total Students</h3>
+                <p id="totalStudents">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Total Fees</h3>
+                <p id="totalFees">₹0</p>
+            </div>
+
+            <div class="card">
+                <h3>Collected</h3>
+                <p id="collectedFees">₹0</p>
+            </div>
+
+            <div class="card">
+                <h3>Pending</h3>
+                <p id="pendingFees">₹0</p>
+            </div>
+        </section>
+
+        <section class="form-section">
+            <h2>Add Student</h2>
+
+            <form id="studentForm">
+                <input type="text" id="name"
+                    placeholder="Student Name" required>
+
+                <input type="text" id="usn"
+                    placeholder="Student USN" required>
+
+                <input type="text" id="className"
+                    placeholder="Class / Semester" required>
+
+                <input type="number" id="fee"
+                    placeholder="Total Fee Amount" min="0" required>
+
+                <input type="number" id="paid"
+                    placeholder="Amount Paid" min="0" required>
+
+                <button type="submit">Add Student</button>
+            </form>
+        </section>
+
+        <section class="table-section">
+            <h2>Student Records</h2>
+
+            <input type="text" id="search"
+                placeholder="Search by name or USN">
+
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Name</th>
+                            <th>USN</th>
+                            <th>Class</th>
+                            <th>Total Fee</th>
+                            <th>Paid</th>
+                            <th>Pending</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="studentTable"></tbody>
+                </table>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
